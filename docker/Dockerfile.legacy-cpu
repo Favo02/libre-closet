@@ -7,7 +7,7 @@
 # here against Alpine's libvips. Everything else matches docker/Dockerfile.
 #
 # Build from the repository root:
-#   podman build --format docker -f docker/Dockerfile.legacy-cpu -t libre-closet:legacy-cpu .
+#   docker build -f docker/Dockerfile.legacy-cpu -t libre-closet:legacy-cpu .
 
 ARG NODE_IMAGE=docker.io/library/node:22.24.0-alpine3.25
 
